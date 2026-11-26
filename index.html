@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luna 🖤 | gothlunax</title>
+<meta name="description" content="Are you here to talk to me? Come baby, text me 🖤">
+<meta property="og:title" content="Luna 🖤 | gothlunax">
+<meta property="og:description" content="Are you here to talk to me? Come baby, text me 🖤">
+<meta property="og:image" content="/luna.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖤</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: hushed, nocturnal, elegant — a candlelit invitation, not a billboard.
+   IDEA: a cathedral rose window at midnight; each link is a stone plaque under it.
+   PICTURE: full moon framed by a pointed gothic arch, thorned rose vines climbing the sides.
+   COLOUR and TYPE: near-black #0b080c ground, bone #ece4dc ink, blood red #9e1b32 accent; Pirata One name, Cormorant Garamond text.
+   LAYOUT: one centred column, arch picture on top, name, bio, link plaques, quiet footer. */
+:root{color-scheme:dark;--bg:#0b080c;--bg2:#160f15;--ink:#ece4dc;--mute:#a3949a;--line:#3a2630;--red:#9e1b32;--red2:#c2304b;--moon:#f1e7da;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;color:var(--ink);font:17px/1.55 "Cormorant Garamond",Georgia,"Times New Roman",serif;overflow-x:clip;
+  background:radial-gradient(120% 70% at 50% 0%,#2a1220 0%,var(--bg2) 38%,var(--bg) 75%) fixed,var(--bg);display:flex;justify-content:center;padding:28px 18px 36px}
+.wrap{width:100%;max-width:460px;text-align:center}
+.fig{position:relative;width:100%;max-width:340px;aspect-ratio:1/1.12;margin:0 auto 6px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.glow{animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.glow{animation:none}a.link{transition:none}}
+.photo{display:block;width:100%;height:auto;max-width:300px;aspect-ratio:1;object-fit:cover;margin:6px auto 20px;border-radius:50%;border:3px solid #9e1b32;box-shadow:0 0 0 6px rgba(158,27,50,.18),0 18px 50px rgba(158,27,50,.4),0 0 80px rgba(120,40,160,.25)}
+h1{font:400 clamp(46px,13vw,64px)/1.05 "Pirata One","UnifrakturCook",Georgia,serif;margin:0;letter-spacing:.5px;text-wrap:balance}
+h1 span{color:var(--red2);font-size:.6em;vertical-align:.25em;margin-left:4px}
+.handle{margin:4px 0 14px;color:var(--mute);font-size:18px;font-style:italic}
+.bio{margin:0 auto 26px;max-width:340px;font-size:19px;line-height:1.5}
+.bio em{color:var(--red2);font-style:italic}
+.links{display:flex;flex-direction:column;gap:12px}
+a.link{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:14px 14px 4px 4px;
+  background:linear-gradient(180deg,#1c1219,#130c12);border:1px solid var(--line);color:var(--ink);text-decoration:none;
+  font-size:20px;font-weight:600;transition:transform .15s,border-color .15s,box-shadow .15s}
+a.link:hover,a.link:focus-visible{transform:translateY(-2px);border-color:var(--red);box-shadow:0 10px 26px rgba(158,27,50,.28)}
+a.link:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+a.link .ic{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:#0e090d}
+a.link .ic svg{width:20px;height:20px;fill:none;stroke:var(--moon);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+a.link .t{flex:1;text-align:left;line-height:1.2}
+a.link small{display:block;font-size:15px;font-weight:500;color:var(--mute);font-style:italic}
+a.link .ar{color:var(--mute);font-size:20px}
+a.main{background:linear-gradient(180deg,#a51f37,#6e1022);border-color:#c2304b;box-shadow:0 12px 30px rgba(158,27,50,.35)}
+a.main small,a.main .ar{color:#f3d7dc}
+a.main .ic{background:rgba(0,0,0,.25);border-color:rgba(255,255,255,.25)}
+a.main{position:relative;margin-top:10px}
+.off{position:absolute;top:-13px;right:14px;padding:3px 10px;border-radius:99px;background:var(--moon);color:#6e1022;font:700 14px/1.3 "Cormorant Garamond",Georgia,serif;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.4);transform:rotate(3deg)}
+.divider{display:flex;align-items:center;gap:12px;margin:26px auto 14px;max-width:260px;color:var(--red2)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+footer{font-size:14px;color:var(--mute);line-height:1.5}
+
+/* eye-catching brand icons */
+a.link .ic{width:50px;height:50px;border:none;position:relative}
+a.link .ic svg{width:26px;height:26px}
+a.link .ic.fv{background:radial-gradient(circle at 35% 30%,#3df0a0,#0fa865 70%);box-shadow:0 0 0 2px #0b080c,0 0 0 4px #3df0a0,0 0 18px 4px rgba(61,240,160,.55)}
+a.link .ic.fv b{font:900 26px/1 Arial,Helvetica,sans-serif;color:#0b080c;letter-spacing:-1px}
+a.link .ic.tt{background:#000;box-shadow:0 0 0 2px #25f4ee,0 0 0 4px #fe2c55,0 0 18px 4px rgba(254,44,85,.45)}
+a.link .ic.tt svg{stroke:#fff;stroke-width:2.4;filter:drop-shadow(-1.5px -1px 0 #25f4ee) drop-shadow(1.5px 1px 0 #fe2c55)}
+a.link .ic.tg{background:radial-gradient(circle at 35% 30%,#5cc8ff,#1c8fd6 70%);box-shadow:0 0 0 2px #0b080c,0 0 0 4px #5cc8ff,0 0 18px 4px rgba(92,200,255,.5)}
+a.link .ic.tg svg{fill:#fff;stroke:#fff;stroke-width:1.2}
+a.link .ic::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid currentColor;opacity:0;animation:ping 2.4s ease-out infinite}
+a.link .ic.fv::after{color:#3df0a0}a.link .ic.tt::after{color:#fe2c55;animation-delay:.8s}a.link .ic.tg::after{color:#5cc8ff;animation-delay:1.6s}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.55);opacity:0}}
+a.link:hover .ic{transform:scale(1.08) rotate(-4deg)}a.link .ic{transition:transform .2s}
+@media (prefers-reduced-motion:reduce){a.link .ic::after{animation:none}}
+
+/* living background: drifting fog + rising embers */
+.bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.fog{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;mix-blend-mode:screen}
+.fog.a{width:70vmax;height:70vmax;left:-25vmax;top:-20vmax;background:radial-gradient(circle,#7a1430 0%,transparent 65%);animation:driftA 22s ease-in-out infinite alternate}
+.fog.b{width:60vmax;height:60vmax;right:-25vmax;top:30vh;background:radial-gradient(circle,#4b1a6e 0%,transparent 65%);animation:driftB 28s ease-in-out infinite alternate}
+.fog.c{width:55vmax;height:55vmax;left:-10vmax;bottom:-30vmax;background:radial-gradient(circle,#5e0f24 0%,transparent 65%);animation:driftA 34s ease-in-out infinite alternate-reverse}
+@keyframes driftA{to{transform:translate(18vw,12vh) scale(1.15)}}
+@keyframes driftB{to{transform:translate(-20vw,-14vh) scale(1.2)}}
+.ember{position:absolute;bottom:-10px;width:var(--s);height:var(--s);border-radius:50%;background:#ff4d6d;box-shadow:0 0 8px 2px rgba(255,77,109,.7);opacity:0;animation:rise var(--d) linear infinite;animation-delay:var(--w)}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}70%{opacity:.6}100%{transform:translate(var(--x),-105vh);opacity:0}}
+@media (prefers-reduced-motion:reduce){.fog,.ember{animation:none}.ember{display:none}}
+</style>
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"><div class="fog a"></div><div class="fog b"></div><div class="fog c"></div><i class="ember" style="left:43%;--s:3px;--d:15s;--w:-1s;--x:-51px"></i><i class="ember" style="left:70%;--s:2px;--d:14s;--w:-18s;--x:-53px"></i><i class="ember" style="left:66%;--s:3px;--d:9s;--w:-2s;--x:-5px"></i><i class="ember" style="left:55%;--s:2px;--d:12s;--w:-2s;--x:10px"></i><i class="ember" style="left:56%;--s:2px;--d:18s;--w:-3s;--x:-32px"></i><i class="ember" style="left:82%;--s:5px;--d:9s;--w:-18s;--x:14px"></i><i class="ember" style="left:52%;--s:2px;--d:12s;--w:-1s;--x:11px"></i><i class="ember" style="left:19%;--s:3px;--d:15s;--w:-4s;--x:9px"></i><i class="ember" style="left:17%;--s:5px;--d:13s;--w:-17s;--x:44px"></i><i class="ember" style="left:89%;--s:3px;--d:10s;--w:-18s;--x:13px"></i><i class="ember" style="left:83%;--s:3px;--d:14s;--w:-3s;--x:10px"></i><i class="ember" style="left:93%;--s:2px;--d:18s;--w:-1s;--x:19px"></i><i class="ember" style="left:28%;--s:4px;--d:17s;--w:-13s;--x:39px"></i><i class="ember" style="left:42%;--s:4px;--d:18s;--w:-14s;--x:-14px"></i><i class="ember" style="left:40%;--s:3px;--d:11s;--w:-7s;--x:-50px"></i><i class="ember" style="left:75%;--s:3px;--d:17s;--w:-15s;--x:52px"></i><i class="ember" style="left:45%;--s:4px;--d:13s;--w:-2s;--x:-45px"></i><i class="ember" style="left:67%;--s:4px;--d:11s;--w:-10s;--x:-41px"></i><i class="ember" style="left:64%;--s:4px;--d:9s;--w:-2s;--x:37px"></i><i class="ember" style="left:73%;--s:5px;--d:14s;--w:-10s;--x:28px"></i><i class="ember" style="left:46%;--s:5px;--d:16s;--w:-18s;--x:42px"></i><i class="ember" style="left:60%;--s:2px;--d:10s;--w:-8s;--x:0px"></i></div>
+<main class="wrap">
+  <img class="photo" src="luna.jpg" alt="Luna" width="700" height="700">
+
+  <h1>Luna<span>🖤</span></h1>
+  <p class="handle">@gothlunax</p>
+  <p class="bio">Are you here to talk to me? Come baby, <em>text me</em> :) I got everything for you 💦🖤💋</p>
+
+  <nav class="links" aria-label="Links">
+    <a class="link main" href="https://www.fanvue.com/gothlunax02" target="_blank" rel="noopener">
+      <span class="ic fv"><b>F</b></span>
+      <span class="off">50% OFF</span>
+      <span class="t">Text me here baby 💦💋<small>Fanvue · 50% off your subscription · 18+</small></span><span class="ar">→</span></a>
+    <a class="link" href="https://www.tiktok.com/@gothlunax" target="_blank" rel="noopener">
+      <span class="ic tt"><svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.8 2.4 4.6 5 4.8"/></svg></span>
+      <span class="t">TikTok<small>Short videos</small></span><span class="ar">→</span></a>
+  </nav>
+
+  <div class="divider" aria-hidden="true">✝</div>
+  <footer>Content intended for adults only (18+).<br>© 2026 Luna · gothlunax</footer>
+</main>
+</body>
+</html>
