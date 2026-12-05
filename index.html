@@ -98,6 +98,8 @@ a.link:hover .ic{transform:scale(1.08) rotate(-4deg)}a.link .ic{transition:trans
 @keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}70%{opacity:.6}100%{transform:translate(var(--x),-105vh);opacity:0}}
 @media (prefers-reduced-motion:reduce){.fog,.ember{animation:none}.ember{display:none}}
 </style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"><div class="fog a"></div><div class="fog b"></div><div class="fog c"></div><i class="ember" style="left:43%;--s:3px;--d:15s;--w:-1s;--x:-51px"></i><i class="ember" style="left:70%;--s:2px;--d:14s;--w:-18s;--x:-53px"></i><i class="ember" style="left:66%;--s:3px;--d:9s;--w:-2s;--x:-5px"></i><i class="ember" style="left:55%;--s:2px;--d:12s;--w:-2s;--x:10px"></i><i class="ember" style="left:56%;--s:2px;--d:18s;--w:-3s;--x:-32px"></i><i class="ember" style="left:82%;--s:5px;--d:9s;--w:-18s;--x:14px"></i><i class="ember" style="left:52%;--s:2px;--d:12s;--w:-1s;--x:11px"></i><i class="ember" style="left:19%;--s:3px;--d:15s;--w:-4s;--x:9px"></i><i class="ember" style="left:17%;--s:5px;--d:13s;--w:-17s;--x:44px"></i><i class="ember" style="left:89%;--s:3px;--d:10s;--w:-18s;--x:13px"></i><i class="ember" style="left:83%;--s:3px;--d:14s;--w:-3s;--x:10px"></i><i class="ember" style="left:93%;--s:2px;--d:18s;--w:-1s;--x:19px"></i><i class="ember" style="left:28%;--s:4px;--d:17s;--w:-13s;--x:39px"></i><i class="ember" style="left:42%;--s:4px;--d:18s;--w:-14s;--x:-14px"></i><i class="ember" style="left:40%;--s:3px;--d:11s;--w:-7s;--x:-50px"></i><i class="ember" style="left:75%;--s:3px;--d:17s;--w:-15s;--x:52px"></i><i class="ember" style="left:45%;--s:4px;--d:13s;--w:-2s;--x:-45px"></i><i class="ember" style="left:67%;--s:4px;--d:11s;--w:-10s;--x:-41px"></i><i class="ember" style="left:64%;--s:4px;--d:9s;--w:-2s;--x:37px"></i><i class="ember" style="left:73%;--s:5px;--d:14s;--w:-10s;--x:28px"></i><i class="ember" style="left:46%;--s:5px;--d:16s;--w:-18s;--x:42px"></i><i class="ember" style="left:60%;--s:2px;--d:10s;--w:-8s;--x:0px"></i></div>
@@ -120,5 +122,13 @@ a.link:hover .ic{transform:scale(1.08) rotate(-4deg)}a.link .ic{transition:trans
   <div class="divider" aria-hidden="true">✝</div>
   <footer>Content intended for adults only (18+).<br>© 2026 Luna · gothlunax</footer>
 </main>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+  var h = a.getAttribute('href') || '';
+  var n = /fanvue/i.test(h) ? 'Fanvue' : /t\.me|telegram/i.test(h) ? 'Telegram' : /tiktok/i.test(h) ? 'TikTok' : /instagram/i.test(h) ? 'Instagram' : null;
+  if (n) window.va('event', { name: 'Klik ' + n });
+});
+</script>
 </body>
 </html>
